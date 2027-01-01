@@ -1,6 +1,6 @@
 {
-  "name": "マイ家計ダッシュボード",
-  "short_name": "家計簿",
+  "name": "Money Hub",
+  "short_name": "Money Hub",
   "description": "ご本人専用の家計・支出・請求・口座監査ダッシュボード",
   "start_url": "./",
   "scope": "./",
